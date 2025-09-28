@@ -1,0 +1,23 @@
+Gen AI SDK (software Development KIT) = install → authenticate → pick model → send request → use response. 
+
+Steps:
+
+1. Installing the Gen AI SDK.
+2. Get API key and Connect using py.
+3. Sending text (Simple TEXT) and multimodal prompts(TEXT + Img).
+4. Setting system instructions(polite , professional)
+5. Configuring model parameters and safety filters.(limiting the words etc)
+6. Managing model interactions (multi-turn chat, content streaming, asynchronous requests).
+7. Using advanced features (token counting, context caching, function calling, batch prediction, text embeddings).
+Token counting: Helps you know how much input/output you’re using (billing + limits).
+
+Context caching: Save conversation state for reuse later (faster + cheaper).
+
+Function calling: AI can call your code functions to get real-world data.
+
+Ex: AI calls get_weather("Chennai") and replies with the weather.
+
+Batch prediction: Send multiple prompts at once → AI processes them in parallel.
+
+Text embeddings: AI converts text into vectors (numbers) for tasks like search, recommendations, similarity checks.
+
